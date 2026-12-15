@@ -1,5 +1,4 @@
-# NeetCode Solutions — @aastha123rt
-
+# Solutions 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
 ---
